@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Shift.ico</ApplicationIcon>
+    <Description>Keyboard layout switcher for Windows</Description>
+    <Version>1.0.0</Version>
+    <Authors>Shift contributors</Authors>
+    <Copyright>Copyright (c) 2026 Shift contributors</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests\**;dist\**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Aurora.png;Assets\Shift.ico;Assets\Paused.ico" />
+    <EmbeddedResource Include="Translations.txt" LogicalName="Shift.Translations.txt" />
+    <EmbeddedResource Include="LICENSE.txt" LogicalName="Shift.LICENSE.txt" />
+    <InternalsVisibleTo Include="Shift.Tests" />
+  </ItemGroup>
+</Project>
